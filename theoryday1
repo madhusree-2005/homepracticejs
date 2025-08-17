@@ -1,0 +1,111 @@
+javascript is a versatile, high level programming language that  is widely supports across all major operating systems
+it can runnedd online and on commputer
+uses : making web pages interactive  used in mobile apps,web app , game development etc 
+# variables and constants 
+variable is a container stored to store data
+let,var : used to declare a variable 
+let ,const,var 
+examples ::
+var age;
+let name ;
+variables cannot be a keywords like if,else, let,var etc
+const variable cannot be changes
+# datatypes :: primitive and non primitive
+primitive:: string,null,undefined,int,boolean
+non primitive:: objects and arrays 
+#strings 
+single quotes ,double quotes,backticks
+#numbers  :: int ,float.,bigint 
+
+comments :: //,/* */
+
+# conversions :: implicit conversion: aurtomatic type conversion
+explicit conversion : manual type conversion 
+
+#loops
+while (condition){
+    //body of the loop
+}
+do ...while loop 
+do {
+    console.log(i)
+    i--;
+}while (i>0)
+
+#loops from chatgpt
+🔹 1. for loop
+
+Runs a block of code a specific number of times.
+
+for (let i = 0; i < 5; i++) {
+  console.log("Number: " + i);
+}
+
+
+➡️ Runs from 0 to 4.
+
+🔹 2. while loop
+
+Runs as long as the condition is true.
+
+let i = 0;
+while (i < 5) {
+  console.log("Number: " + i);
+  i++;
+}
+
+🔹 3. do...while loop
+
+Runs at least once, then checks the condition.
+
+let i = 0;
+do {
+  console.log("Number: " + i);
+  i++;
+} while (i < 5);
+
+🔹 4. for...in loop
+
+Loops through the properties of an object.
+
+const person = { name: "Madhu", age: 20, city: "Hyderabad" };
+
+for (let key in person) {
+  console.log(key + ": " + person[key]);
+}
+
+🔹 5. for...of loop
+
+Loops through the values of an iterable (arrays, strings, etc.).
+
+const fruits = ["apple", "banana", "mango"];
+
+for (let fruit of fruits) {
+  console.log(fruit);
+}
+
+🔹 6. forEach() method
+
+Special loop for arrays.
+
+const numbers = [1, 2, 3, 4];
+
+numbers.forEach(function(num) {
+  console.log(num);
+});
+
+
+✅ Summary:
+
+for → repeat fixed times
+
+while → repeat until condition fails
+
+do...while → runs at least once
+
+for...in → loop through object keys
+
+for...of → loop through array/string values
+
+forEach → array method for looping
+
